@@ -1,0 +1,24 @@
+{
+  "format": "mumu-snapshot-v1",
+  "capturedAt": "2026-12-06T08:00:00Z",
+  "scope": {"souls": true},
+  "player": {"shortId": "mumu-test", "name": "御魂测试角色", "serverName": "测试区"},
+  "hero_equips": [
+    {
+      "id": "00001",
+      "setId": "12",
+      "slot": 2,
+      "quality": 6,
+      "level": 15,
+      "mainAttrType": "speed",
+      "mainAttrValue": 57,
+      "subAttributes": [
+        {"type": "hp_rate", "value": 0.01707929735657777, "enhancementCount": 0},
+        {"type": "speed", "value": 10, "enhancementCount": null}
+      ],
+      "equippedState": "inventory",
+      "garbage": false,
+      "initialSubstatCount": null
+    }
+  ]
+}

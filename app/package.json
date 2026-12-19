@@ -1,0 +1,36 @@
+{
+  "name": "yinyangdai-app",
+  "description": "阴阳代工作台 - 面向《阴阳师》玩家的本地桌面辅助工具，支持角色快照、御魂评分、式神图鉴、阵容助手与模拟器直读",
+  "keywords": [
+    "阴阳师",
+    "阴阳师辅助工具",
+    "阴阳师工作台",
+    "御魂评分",
+    "式神图鉴",
+    "阵容助手",
+    "模拟器直读"
+  ],
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-clipboard-manager": "^2.5.0",
+    "@tauri-apps/plugin-opener": "^2.7.3",
+    "vue": "^3.5"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@types/node": "^22",
+    "@vitejs/plugin-vue": "^5",
+    "typescript": "^5.6",
+    "vite": "^6",
+    "vue-tsc": "^2.1"
+  }
+}

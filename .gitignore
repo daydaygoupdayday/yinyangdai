@@ -1,0 +1,59 @@
+# Local data and personal user data
+/.yinyangdai-data/
+/.yinyangdai-live/
+/.yinyangdai*/
+/appdata/
+/data/
+/userdata/
+/captures/
+/snapshots/
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+current-data-*.json
+
+# Local configuration, secrets, and logs
+.env
+.env.*
+!.env.example
+*.local
+*.log
+
+# Dependencies, caches, and build output
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/app/node_modules/
+/app/dist/
+/app/src-tauri/.bundle/
+/app/src-tauri/gen/
+/app/src-tauri/target/
+/output/
+/release/*.exe
+!/release/阴阳代工作台_1.0.0_x64-setup.exe
+/release/*.msi
+/release/*.zip
+/release/*.7z
+/release/*.blockmap
+/release/*.sig
+
+# Local research material. Keep the automated checks and their fixtures.
+/re/*
+!/re/smoke_*.py
+!/re/fixtures/
+/re/fixtures/*
+!/re/fixtures/mumu-result-groups.json
+!/re/fixtures/mumu-result-minimal.json
+
+# Temporary files, backups, and local editor/OS files
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

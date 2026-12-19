@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>阴阳代工作台 - 阴阳师辅助工具</title>
+    <meta name="description" content="阴阳代工作台是一款面向《阴阳师》玩家的本地 Windows 桌面辅助工具，支持角色数据读取、御魂评分分析、式神图鉴、阵容助手、面板计算与 MuMu / 雷电模拟器直读。" />
+    <meta name="keywords" content="阴阳师,阴阳师辅助工具,阴阳师工作台,阴阳师数据工具,阴阳师御魂评分,阴阳师御魂分析,阴阳师式神图鉴,阴阳师阵容助手,阴阳师模拟器直读,阴阳师桌面版,阴阳代,阴阳代工作台,Onmyoji,Onmyoji helper,MuMu模拟器,雷电模拟器" />
+    <meta name="author" content="daydaygoupdayday" />
+    <meta name="robots" content="index,follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="阴阳代工作台" />
+    <meta property="og:title" content="阴阳代工作台 - 阴阳师辅助工具" />
+    <meta property="og:description" content="面向《阴阳师》玩家的本地 Windows 桌面辅助工具，支持御魂评分、式神图鉴、阵容助手与 MuMu / 雷电模拟器直读。" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "阴阳代工作台",
+        "alternateName": ["阴阳代", "阴阳师辅助工具", "YinYangDai Workbench"],
+        "description": "面向《阴阳师》玩家的本地 Windows 桌面辅助工具，支持角色数据读取、御魂精确评分与面板计算、式神图鉴、阵容助手、结界卡与游戏资产管理，以及 MuMu / 雷电模拟器直读。",
+        "applicationCategory": "GameApplication",
+        "applicationSubCategory": "阴阳师辅助工具",
+        "operatingSystem": "Windows 10, Windows 11",
+        "softwareVersion": "1.0.0",
+        "inLanguage": "zh-CN",
+        "keywords": "阴阳师, 阴阳师辅助工具, 阴阳师工作台, 御魂评分, 御魂分析, 式神图鉴, 阵容助手, 模拟器直读, 阴阳代工作台",
+        "author": {
+          "@type": "Organization",
+          "name": "daydaygoupdayday"
+        },
+        "license": "https://opensource.org/licenses/MIT"
+      }
+    </script>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f6f8fb;
+        --card: #ffffff;
+        --text: #172033;
+        --muted: #5a6578;
+        --line: #dde4ef;
+        --accent: #2f6fed;
+        --accent-dark: #2154bd;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Microsoft YaHei", "PingFang SC", system-ui, -apple-system, "Segoe UI", sans-serif;
+        line-height: 1.75;
+      }
+      a {
+        color: var(--accent);
+      }
+      header {
+        padding: 64px 20px 48px;
+        background: linear-gradient(135deg, #eef4ff 0%, #f8f5ff 55%, #eefaf7 100%);
+        border-bottom: 1px solid var(--line);
+      }
+      .wrap {
+        max-width: 1020px;
+        margin: 0 auto;
+      }
+      .eyebrow {
+        display: inline-block;
+        margin: 0 0 14px;
+        padding: 4px 12px;
+        border: 1px solid #c9d8f7;
+        border-radius: 999px;
+        color: var(--accent-dark);
+        background: rgba(255, 255, 255, 0.7);
+        font-size: 14px;
+        font-weight: 600;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(30px, 5vw, 48px);
+        line-height: 1.25;
+      }
+      .lead {
+        margin: 0 0 24px;
+        max-width: 760px;
+        color: var(--muted);
+        font-size: 18px;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 11px 20px;
+        border-radius: 10px;
+        background: var(--accent);
+        color: #fff;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .btn:hover {
+        background: var(--accent-dark);
+      }
+      .btn-secondary {
+        background: #fff;
+        color: var(--text);
+        border: 1px solid var(--line);
+      }
+      .btn-secondary:hover {
+        background: #f0f4fb;
+      }
+      main {
+        padding: 36px 20px 56px;
+      }
+      section + section {
+        margin-top: 40px;
+      }
+      h2 {
+        margin: 0 0 16px;
+        font-size: 26px;
+        line-height: 1.35;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 14px;
+      }
+      .card {
+        padding: 18px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+      }
+      .card h3 {
+        margin: 0 0 8px;
+        font-size: 17px;
+      }
+      .card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 15px;
+      }
+      .faq {
+        padding: 18px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+      }
+      .faq h3 {
+        margin: 0 0 6px;
+        font-size: 17px;
+      }
+      .faq p {
+        margin: 0 0 16px;
+        color: var(--muted);
+      }
+      .faq p:last-child {
+        margin-bottom: 0;
+      }
+      footer {
+        padding: 24px 20px 40px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <p class="eyebrow">阴阳师辅助工具 · 本地数据工作台</p>
+        <h1>阴阳代工作台</h1>
+        <p class="lead">
+          面向《阴阳师》玩家的本地 Windows 桌面辅助工具，提供角色快照读取、御魂精确评分与面板计算、式神图鉴、阵容助手、结界卡与游戏资产管理，以及 MuMu / 雷电模拟器直读。所有角色数据与分析结果均保存在本机。
+        </p>
+        <div class="actions">
+          <a class="btn" data-repo-link href="https://github.com/daydaygoupdayday">在 GitHub 查看项目与下载</a>
+          <a class="btn btn-secondary" href="#features">查看功能</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section id="features">
+        <h2>核心功能</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>阴阳师数据读取</h3>
+            <p>支持本机快照、MuMu 模拟器 / 雷电模拟器直读与手动 JSON 导入，可批量读取并按数据组管理。</p>
+          </article>
+          <article class="card">
+            <h3>御魂评分与分析</h3>
+            <p>内置精确评分算法与 4 套评分标准，展示准入规则、贡献分、成长分、用途评估、聚合建议与数据质量。</p>
+          </article>
+          <article class="card">
+            <h3>式神图鉴与收录</h3>
+            <p>查看式神稀有度、技能说明、持有实例、传记以及图鉴收录和外观收藏情况。</p>
+          </article>
+          <article class="card">
+            <h3>阵容助手</h3>
+            <p>按副本、玩法、难度和配置条件筛选阵容，查看来源与配置状态并复制方案码。</p>
+          </article>
+          <article class="card">
+            <h3>面板计算与提升</h3>
+            <p>根据基础面板与目标属性计算配装差距、强化候选和替换方案。</p>
+          </article>
+          <article class="card">
+            <h3>本地数据与隐私</h3>
+            <p>不要求登录账号，不上传角色数据；浏览器访问只显示桌面版提示，不读取本机数据。</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>支持的模拟器版本</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>MuMu 模拟器 6.8.x</h3>
+            <p>当前实测 6.8.21.0，Android 15，arm64；官方下载页当前版本 6.8.23。</p>
+          </article>
+          <article class="card">
+            <h3>雷电模拟器 9.x</h3>
+            <p>当前实测 9.5.39.0，Android 9，x86_64；官方雷电 9 下载当前版本 9.5.50。</p>
+          </article>
+        </div>
+        <p>仅支持 64 位 ABI（x86_64 / arm64），需在模拟器中开启 Root 并保持游戏已登录。</p>
+      </section>
+
+      <section>
+        <h2>常见问题</h2>
+        <div class="faq">
+          <h3>阴阳代工作台是什么？</h3>
+          <p>它是一款面向《阴阳师》玩家的本地 Windows 桌面辅助工具，也常被用于搜索阴阳师御魂评分、式神图鉴、阵容助手、模拟器直读等能力。</p>
+          <h3>在哪里下载？</h3>
+          <p>请点击页面上的“在 GitHub 查看项目与下载”进入 GitHub 仓库，在 README 的“下载与安装”中获取 Windows 安装包与校验文件。</p>
+          <h3>项目是开源的吗？</h3>
+          <p>是，基于 MIT License 开源，源码包含 Tauri + Vue 桌面前端、Rust 桌面外壳与 Python FastAPI 本地引擎。</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        阴阳代工作台 · 阴阳师辅助工具 · 独立开源项目 · <span id="year">2026</span>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var host = location.hostname;
+        var repo = location.pathname.split("/").filter(Boolean)[0];
+        var match = host.match(/^([^.]+)\.github\.io$/i);
+        if (match && repo) {
+          var repoUrl = "https://github.com/" + match[1] + "/" + repo;
+          document.querySelectorAll("[data-repo-link]").forEach(function (link) {
+            link.href = repoUrl;
+          });
+        }
+        var year = document.getElementById("year");
+        if (year) year.textContent = String(new Date().getFullYear());
+      })();
+    </script>
+  </body>
+</html>

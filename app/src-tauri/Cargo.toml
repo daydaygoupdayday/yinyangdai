@@ -1,0 +1,36 @@
+[package]
+name = "yinyangdai-app"
+version = "1.0.0"
+description = "阴阳代工作台 - 阴阳师辅助工具与本地数据工作台"
+edition = "2021"
+rust-version = "1.90"
+
+[lib]
+name = "yinyangdai_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["image-png"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"
+chrono = "0.4"
+uuid = { version = "1", features = ["v4"] }
+tokio = { version = "1", features = ["time", "macros", "sync"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "blocking"] }
+log = "0.4"
+env_logger = "0.11"
+rand = "0.8"
+dirs = "5"
+thiserror = "2"
+tauri-plugin-opener = "2"
+tauri-plugin-clipboard-manager = "2"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true

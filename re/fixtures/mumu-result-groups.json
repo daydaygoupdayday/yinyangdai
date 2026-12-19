@@ -1,0 +1,24 @@
+{
+  "format": "mumu-snapshot-v1",
+  "capturedAt": "2026-12-06T09:00:00Z",
+  "scope": {"heroes": true, "items": true, "realmCards": true, "guild": true, "taskRecords": true},
+  "player": {"shortId": "mumu-groups-test", "name": "多组数据测试角色"},
+  "heroes": {
+    "hero-1": {"heroId": "217", "star": 6, "level": 40, "lock": true, "awake": 1, "skinfo": [[101, 2]]}
+  },
+  "heroesBagCount": 2,
+  "heroBookShards": [[217, 2, 0, 50, 0]],
+  "hunlings": [{"id": 11, "star": 2}],
+  "currency": {"coin": 1200, "jade": 34},
+  "collections": {"kinds": {"skin": [112], "frame": []}},
+  "realmCards": [["card-1", 200444, 20, [4000, 1]]],
+  "guild": {
+    "level": 10, "activeMemberCount": 1, "extra": {"name": "测试寮", "member_count": 1},
+    "members": [{"name": "测试成员", "contribution": 200, "active": true}]
+  },
+  "taskRecords": {
+    "daily": {"bossRetreat": {"available": true, "challengeCompleted": true}},
+    "weekly": {"pvp": {"available": true, "completed": false}},
+    "realmCardStatus": {"own": {"available": true, "active": true, "itemId": 200444, "expires": 1800000000}}
+  }
+}

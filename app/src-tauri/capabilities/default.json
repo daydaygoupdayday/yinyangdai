@@ -1,0 +1,18 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main-capability",
+  "description": "主窗口能力：允许事件接收、写入剪贴板及用默认浏览器打开指定官方下载地址；引擎生命周期由 Rust 托管",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:event:default",
+    "clipboard-manager:allow-write-text",
+    {
+      "identifier": "opener:allow-open-url",
+      "allow": [
+        { "url": "https://mumu.163.com/download/" },
+        { "url": "https://lddl01.ldmnq.com/download/leidian9/ldinst_9.5.50.exe" }
+      ]
+    }
+  ]
+}
